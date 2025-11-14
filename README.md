@@ -89,10 +89,10 @@ if (ejecutar_bloque) mostrar($2);
 
 Esto garantiza que:
 
-✔ El bloque completo se ejecuta solo si la condición es verdadera.
-✔ La sintaxis se valida tanto si se ejecuta como si no.
+- El bloque completo se ejecuta solo si la condición es verdadera.
 
----
+- La sintaxis se valida tanto si se ejecuta como si no.
+
 
 
 ## Conclusiones
